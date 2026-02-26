@@ -5,7 +5,7 @@ import Contact from "@/sections/Contact";
 import Services from "@/sections/Services";
 import Testimonials from "@/sections/Testimonials";
 import Footer from "@/sections/Footer";
-import { NavigationOff } from "lucide-react";
+import MultiStepForm from "@/sections/MultiForm";
 
 export default function Home() {
   return (
@@ -16,7 +16,9 @@ export default function Home() {
      <Services/>
      <Testimonials/>
      <Contact/>
+     <MultiStepForm/>
      <Footer/>
+
     </>
   );
 }
